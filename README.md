@@ -100,7 +100,7 @@ To build the installer, install Python 3 and [NSIS 3](https://nsis.sourceforge.i
 
 ## License
 
-Free to use, change and share under the [MIT License](LICENSE).
+[MIT License with the Commons Clause](LICENSE). In short, you're free to use, change and share Golf Remote, including at a business, but you can't sell it. The LICENSE file has the full terms.
 
 ---
 
